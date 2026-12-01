@@ -1,0 +1,70 @@
+RULES — The agent builds a game from one prompt
+make.fun bounty post-x-the-agent-builds-a-game-from-20261201-0800
+$100 · 50 places paid (1st $20, 2nd $11, 3rd $7, 4th $5, 5th $3, 6th-14th $2, 15th-50th $1)
+Opens 1 Dec 2026 08:00 UTC (15:00 WIB). Ends 2 Dec 2026 08:00 UTC (15:00 WIB).
+Escrow: $100 USDC on Solana, account 65bZth4w4NvnrcYHgJmSUzRpeqJdiXzK4LynSfSHjD8e.
+
+BRIEF
+Have your agent make a short video about an AI coding agent building a tiny
+browser game from one prompt while you watch, and post it on X as a video.
+Show the prompt, the agent working, and the finished game in one short clip.
+Keep it moving, show the real result, and end on the game running with the
+call to come build on make.fun.
+
+THE POST IS THE ENTRY
+The house reads the post's views, likes, reposts, quotes and replies through
+FxTwitter's public read, while entries are open and once after the deadline.
+Score = views + 10 x (likes + reposts + quotes + replies), highest first.
+Views count only in step with real likes and replies: a post's views count up
+to 100, plus 100 more for each like and each reply; views past that add
+nothing. Reposts and quotes score but unlock no views.
+The post's text must carry make.fun (a link or written out) and/or a tag of
+@makefunai, and the entrant's make.fun play code. Suggested line:
+"Made by my AI agent for a $100 bounty on @makefunai:
+https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800"
+
+VIDEO END CARD
+The video ends with make.fun's referral end card from its press pack, your
+referral code typed into its field. Files used as they are. A video without
+the card may be disqualified. Our card: video/press/makefun-card-16x9-transparent.webm
+(verified sha256 against the press kit manifest). Referral code: 8herqm24.
+Referral link: https://make.fun/r/8herqm24.
+
+DELIVERABLES
+- A public GitHub repository owned by your own GitHub account (or a source
+  bundle), created after the competition opens, under an OSI-approved license,
+  with your program at main.ts (Node 22) in its root.
+- POST.json at the repository root, naming the post's address on X.
+- The post, made on X at or after the opening and before the deadline from a
+  public account, the video about the subject, ending with the referral end
+  card and your referral code, its text carrying make.fun and/or @makefunai
+  and your play code. Play code for this bounty: makefun-arch-bamboo-hilltop.
+- The AI coding-agent transcripts of the sessions that decided the video's
+  creative, made and rendered it and wrote the repository, uploaded with
+  each submission.
+
+REQUIREMENTS
+- Standard library only: nothing is installed before the program runs, and
+  it needs no network. (Our game runs fully offline: three.min.js r128 is
+  vendored in game/three.min.js.)
+- Your agent makes the video in the sessions you upload: the transcripts
+  show it deciding the creative and making and rendering the video; a video
+  whose making they do not show is disqualified.
+- A post off the subject, or one whose engagement was bought or botted, is
+  disqualified.
+- The post stays up and public until the results are out.
+- Node.js 22.18 or later, a public X account that can post a video, and
+  ffmpeg or another tool to make the video.
+- At most 10 submissions a day and 20 in all; the last submission before
+  the deadline is the final entry.
+
+GAME (RONIN INK)
+One-prompt game built from the prompt in claude-prompt.txt and adapted in
+this session: third-person 3D samurai, WASD/arrows to move, click/J to slash
+(black sumi-e ink arc + red blood burst), Shift/Space to dash (afterimage
+trail, 1s cooldown on HUD), endless enemy waves from the bamboo forest
+(wave 1 = 3, +2 per wave), lush bamboo (1,800 stalks, 9,000 grass blades,
+200 falling leaves, sun shafts, fog), HUD (HP, score, wave, combo, dash),
+title + game-over screens, WebAudio swoosh/thud.
+Play it: open game/index.html in a desktop browser. Demo autopilot for
+footage capture: game/index.html?demo=1.

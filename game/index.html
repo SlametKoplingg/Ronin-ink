@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RONIN INK</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#b9d1a2;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",Georgia,serif;color:#f6efdc;user-select:none;-webkit-user-select:none}
+canvas{display:block;position:fixed;inset:0}
+.layer{position:fixed;inset:0;pointer-events:none}
+#hud{display:none}
+.lbl{position:absolute;left:26px;font-size:11px;letter-spacing:4px;text-shadow:0 1px 3px #000}
+.bar{position:absolute;left:26px;width:320px;background:rgba(8,8,10,.6);border:2px solid #0b0b0d;outline:1px solid rgba(246,239,220,.35)}
+#hpb{top:34px;height:20px}
+#hpf{height:100%;width:100%;background:linear-gradient(#e5453c,#8a1511);transition:width .12s}
+#dsb{top:84px;height:10px}
+#dashf{height:100%;width:100%;background:#f2e3a8}
+#dasht{position:absolute;left:360px;top:78px;font-size:13px;letter-spacing:3px;text-shadow:0 1px 3px #000;color:#f2e3a8}
+#score{position:absolute;right:30px;top:12px;font-size:44px;text-shadow:0 2px 8px #000;letter-spacing:2px}
+#combo{position:absolute;right:32px;top:66px;font-size:22px;color:#ff6a5a;text-shadow:0 2px 6px #000;letter-spacing:3px}
+#wave{position:absolute;left:0;right:0;top:16px;text-align:center;font-size:20px;letter-spacing:6px;text-shadow:0 2px 6px #000}
+#banner{position:absolute;left:0;right:0;top:28%;text-align:center;font-size:clamp(40px,7vw,96px);letter-spacing:.2em;opacity:0;text-shadow:0 4px 18px #000,0 0 3px #000}
+#hurt{position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse at center,rgba(150,0,0,0) 45%,rgba(160,10,10,.75) 100%)}
+.screen{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none;background:radial-gradient(ellipse at center,rgba(8,10,8,.35),rgba(4,5,4,.88))}
+.screen h1{margin:0;font-size:clamp(54px,11vw,150px);letter-spacing:.12em;font-weight:900;text-shadow:0 6px 0 #000,0 0 30px rgba(0,0,0,.8)}
+.screen h1 span{color:#d8352b}
+.seal{display:inline-block;background:#c32a22;color:#f6efdc;font-size:34px;padding:8px 12px;margin-bottom:14px;transform:rotate(-4deg);box-shadow:0 0 0 3px #7c1612 inset}
+.screen p{margin:8px 0;font-size:clamp(14px,1.6vw,20px);letter-spacing:3px;text-shadow:0 2px 6px #000}
+.blink{animation:bl 1.2s infinite;color:#f2e3a8}
+@keyframes bl{50%{opacity:.25}}
+#overscore{font-size:64px;letter-spacing:4px;margin:10px 0}
+</style>
+</head>
+<body>
+<div id="hud" class="layer">
+  <div id="hurt"></div>
+  <div class="lbl" style="top:14px">HP</div><div class="bar" id="hpb"><div id="hpf"></div></div>
+  <div class="lbl" style="top:64px">DASH</div><div class="bar" id="dsb"><div id="dashf"></div></div><div id="dasht"></div>
+  <div id="score">0</div><div id="combo"></div>
+  <div id="wave"></div>
+  <div id="banner"></div>
+</div>
+<div id="title" class="screen" style="display:flex">
+  <div class="seal">斬</div>
+  <h1>RONIN <span>INK</span></h1>
+  <p>Cut through the bamboo. Survive the endless waves.</p>
+  <p style="opacity:.85;font-size:15px">WASD / ARROWS move &nbsp;·&nbsp; CLICK / J slash &nbsp;·&nbsp; SHIFT / SPACE dash &nbsp;·&nbsp; Q/E or right-drag camera</p>
+  <p class="blink" style="margin-top:28px">PRESS ENTER OR CLICK TO BEGIN</p>
+</div>
+<div id="over" class="screen">
+  <div class="seal">終</div>
+  <h1 style="font-size:clamp(40px,7vw,96px)">YOU HAVE <span>FALLEN</span></h1>
+  <div id="overscore">0</div>
+  <p id="overinfo"></p>
+  <p class="blink" style="margin-top:24px">PRESS R TO RESTART</p>
+</div>
+<script src="three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

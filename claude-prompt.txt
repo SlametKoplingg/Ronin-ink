@@ -1,0 +1,15 @@
+Build one complete tiny 3D samurai browser game, ready to play, in two files: index.html and game.js (Three.js from CDN). Title: RONIN INK.
+
+Gameplay (third-person 3D):
+- A samurai with a katana, WASD/arrows to move, camera following from behind.
+- Mouse click or J = katana slash. A slash shows a black sumi-e ink brush-stroke arc effect, and when it hits an enemy, a burst of red blood particles.
+- Shift or Space = dash: a fast smooth burst in the movement direction with an afterimage trail, short cooldown (show it on the HUD).
+- Enemies: waves of enemy samurai/ninja spawning from inside the bamboo forest, MORE enemies every wave (start 3, +2 per wave, no small cap — LOTS of enemies). Enemies approach and attack; getting hit reduces HP.
+- Background: a LUSH bamboo forest — many bamboo stalks, fog, falling leaves, grass on the ground, sunlight breaking through.
+- HUD: HP bar, score, wave number, dash cooldown. Title screen, game-over screen with score + restart (R key).
+- Simple WebAudio swoosh sounds if easy; skip if complicated.
+
+Technical:
+- Only index.html + game.js, Three.js from CDN (unpkg or jsdelivr). No other external assets, nothing to install.
+- Must run immediately when opened in desktop Chrome, smooth 60fps, complete code (no truncation, no placeholders).
+- Print the FULL contents of every file in your answer, do not summarize.
